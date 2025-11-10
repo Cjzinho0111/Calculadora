@@ -91,12 +91,12 @@ button:active{
 
  /*Botão de igual =*/
 .Botao-Igual{
-    background-color: green;
+    background-color: rgb(27, 27, 26);
     color: darkturquoise;
 }
 
 .Botao-Igual:hover{
-    background-color:rgb(51, 100, 3);
+    background-color:rgb(84, 94, 75);
 }
 
  /*Botão de limpar (C)*/
